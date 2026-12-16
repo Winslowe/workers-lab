@@ -8,6 +8,7 @@
     "github": "Winslowe"
   },
   "summary": "Federated blocklist and firewall orchestrator for small server fleets with HMAC-authenticated ingest, cross-server IP correlation, signed per-agent blocklists, auto-expiring bans, and audit logging.",
+  "videoUrl": "https://youtu.be/4KFFVhkPq2A",
   "platforms": ["workers", "tgcloud"],
   "features": ["kv", "d1", "queues", "cron", "callbacks", "endpoints", "miniapp", "schedule"],
   "commands": ["servers", "agent_add", "agent_del", "bans", "ban", "unban", "allow", "digest", "report"],
