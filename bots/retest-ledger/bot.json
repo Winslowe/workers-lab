@@ -8,6 +8,7 @@
     "github": "Winslowe"
   },
   "summary": "Scope-gated pentest remediation verifier, passive HTTP posture regression watcher, os-lab telemetry receiver, and SHA-256 signed attestation hub.",
+  "videoUrl": "https://youtu.be/nMoay_RxNJA",
   "platforms": ["workers", "tgcloud"],
   "features": ["kv", "d1", "queues", "cron", "callbacks", "endpoints", "miniapp", "schedule"],
   "commands": ["roe", "scope_add", "scope_list", "scope_del", "finding_add", "findings", "retest", "attest"],
